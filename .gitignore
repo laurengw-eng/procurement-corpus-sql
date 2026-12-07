@@ -1,0 +1,6 @@
+# The corpus database and the salt that hashes usernames are not published.
+# Rebuild them locally with build_db.py against a private raw corpus.
+.salt
+data/
+__pycache__/
+*.duckdb
